@@ -1,47 +1,71 @@
-@Echo Off
-Title Delete Reg Entries
-cd %systemroot%\system32
-call :IsAdmin
+@echo off
+setlocal EnableExtensions DisableDelayedExpansion
+title Undo NVMe driver values
+:: Undo file. It removes or restores only the values that the apply file writes.
+set /a TOTAL=0
+set /a GOOD=0
 
-Reg.exe delete "HKLM\SYSTEM\CurrentControlSet\Services\stornvme\Parameters" /v "QueueDepth" /f
-Reg.exe delete "HKLM\SYSTEM\CurrentControlSet\Services\stornvme\Parameters" /v "NvmeMaxReadSplit" /f
-Reg.exe delete "HKLM\SYSTEM\CurrentControlSet\Services\stornvme\Parameters" /v "NvmeMaxWriteSplit" /f
-Reg.exe delete "HKLM\SYSTEM\CurrentControlSet\Services\stornvme\Parameters" /v "ForceFlush" /f
-Reg.exe delete "HKLM\SYSTEM\CurrentControlSet\Services\stornvme\Parameters" /v "ImmediateData" /f
-Reg.exe delete "HKLM\SYSTEM\CurrentControlSet\Services\stornvme\Parameters" /v "MaxSegmentsPerCommand" /f
-Reg.exe delete "HKLM\SYSTEM\CurrentControlSet\Services\stornvme\Parameters" /v "MaxOutstandingCmds" /f
-Reg.exe delete "HKLM\SYSTEM\CurrentControlSet\Services\stornvme\Parameters" /v "ForceEagerWrites" /f
-Reg.exe delete "HKLM\SYSTEM\CurrentControlSet\Services\stornvme\Parameters" /v "MaxQueuedCommands" /f
-Reg.exe delete "HKLM\SYSTEM\CurrentControlSet\Services\stornvme\Parameters" /v "MaxOutstandingIORequests" /f
-Reg.exe delete "HKLM\SYSTEM\CurrentControlSet\Services\stornvme\Parameters" /v "NumberOfRequests" /f
-Reg.exe delete "HKLM\SYSTEM\CurrentControlSet\Services\stornvme\Parameters" /v "IoSubmissionQueueCount" /f
-Reg.exe delete "HKLM\SYSTEM\CurrentControlSet\Services\stornvme\Parameters" /v "IoQueueDepth" /f
-Reg.exe delete "HKLM\SYSTEM\CurrentControlSet\Services\stornvme\Parameters" /v "HostMemoryBufferBytes" /f
-Reg.exe delete "HKLM\SYSTEM\CurrentControlSet\Services\stornvme\Parameters" /v "ArbitrationBurst" /f
-Reg.exe delete "HKLM\SYSTEM\CurrentControlSet\Control\StorNVMe\Parameters\Device" /v "StorNVMeAllowZeroLatency" /f
-Reg.exe delete "HKLM\SYSTEM\CurrentControlSet\Control\StorNVMe\Parameters\Device" /v "QueueDepth" /f
-Reg.exe delete "HKLM\SYSTEM\CurrentControlSet\Control\StorNVMe\Parameters\Device" /v "NvmeMaxReadSplit" /f
-Reg.exe delete "HKLM\SYSTEM\CurrentControlSet\Control\StorNVMe\Parameters\Device" /v "NvmeMaxWriteSplit" /f
-Reg.exe delete "HKLM\SYSTEM\CurrentControlSet\Control\StorNVMe\Parameters\Device" /v "ForceFlush" /f
-Reg.exe delete "HKLM\SYSTEM\CurrentControlSet\Control\StorNVMe\Parameters\Device" /v "ImmediateData" /f
-Reg.exe delete "HKLM\SYSTEM\CurrentControlSet\Control\StorNVMe\Parameters\Device" /v "MaxSegmentsPerCommand" /f
-Reg.exe delete "HKLM\SYSTEM\CurrentControlSet\Control\StorNVMe\Parameters\Device" /v "MaxOutstandingCmds" /f
-Reg.exe delete "HKLM\SYSTEM\CurrentControlSet\Control\StorNVMe\Parameters\Device" /v "ForceEagerWrites" /f
-Reg.exe delete "HKLM\SYSTEM\CurrentControlSet\Control\StorNVMe\Parameters\Device" /v "MaxQueuedCommands" /f
-Reg.exe delete "HKLM\SYSTEM\CurrentControlSet\Control\StorNVMe\Parameters\Device" /v "MaxOutstandingIORequests" /f
-Reg.exe delete "HKLM\SYSTEM\CurrentControlSet\Control\StorNVMe\Parameters\Device" /v "NumberOfRequests" /f
-Reg.exe delete "HKLM\SYSTEM\CurrentControlSet\Control\StorNVMe\Parameters\Device" /v "IoSubmissionQueueCount" /f
-Reg.exe delete "HKLM\SYSTEM\CurrentControlSet\Control\StorNVMe\Parameters\Device" /v "IoQueueDepth" /f
-Reg.exe delete "HKLM\SYSTEM\CurrentControlSet\Control\StorNVMe\Parameters\Device" /v "HostMemoryBufferBytes" /f
-Reg.exe delete "HKLM\SYSTEM\CurrentControlSet\Control\StorNVMe\Parameters\Device" /v "ArbitrationBurst" /f
-
-Exit
-
-:IsAdmin
-Reg.exe query "HKU\S-1-5-19\Environment"
-If Not %ERRORLEVEL% EQU 0 (
- Cls & Echo You must have administrator rights to continue ... 
- Pause & Exit
+reg query "HKU\S-1-5-19" >nul 2>&1
+if errorlevel 1 (
+  echo [FAIL] Right-click this file and choose Run as administrator. Nothing was changed.
+  pause
+  exit /b 1
 )
-Cls
-goto:eof
+
+echo Undo NVMe driver values
+echo.
+call :del "HKLM\SYSTEM\CurrentControlSet\Services\stornvme\Parameters" "QueueDepth"
+call :del "HKLM\SYSTEM\CurrentControlSet\Services\stornvme\Parameters" "NvmeMaxReadSplit"
+call :del "HKLM\SYSTEM\CurrentControlSet\Services\stornvme\Parameters" "NvmeMaxWriteSplit"
+call :del "HKLM\SYSTEM\CurrentControlSet\Services\stornvme\Parameters" "ForceFlush"
+call :del "HKLM\SYSTEM\CurrentControlSet\Services\stornvme\Parameters" "ImmediateData"
+call :del "HKLM\SYSTEM\CurrentControlSet\Services\stornvme\Parameters" "MaxSegmentsPerCommand"
+call :del "HKLM\SYSTEM\CurrentControlSet\Services\stornvme\Parameters" "MaxOutstandingCmds"
+call :del "HKLM\SYSTEM\CurrentControlSet\Services\stornvme\Parameters" "ForceEagerWrites"
+call :del "HKLM\SYSTEM\CurrentControlSet\Services\stornvme\Parameters" "MaxQueuedCommands"
+call :del "HKLM\SYSTEM\CurrentControlSet\Services\stornvme\Parameters" "MaxOutstandingIORequests"
+call :del "HKLM\SYSTEM\CurrentControlSet\Services\stornvme\Parameters" "NumberOfRequests"
+call :del "HKLM\SYSTEM\CurrentControlSet\Services\stornvme\Parameters" "IoSubmissionQueueCount"
+call :del "HKLM\SYSTEM\CurrentControlSet\Services\stornvme\Parameters" "IoQueueDepth"
+call :del "HKLM\SYSTEM\CurrentControlSet\Services\stornvme\Parameters" "HostMemoryBufferBytes"
+call :del "HKLM\SYSTEM\CurrentControlSet\Services\stornvme\Parameters" "ArbitrationBurst"
+call :del "HKLM\SYSTEM\CurrentControlSet\Control\StorNVMe\Parameters\Device" "QueueDepth"
+call :del "HKLM\SYSTEM\CurrentControlSet\Control\StorNVMe\Parameters\Device" "NvmeMaxReadSplit"
+call :del "HKLM\SYSTEM\CurrentControlSet\Control\StorNVMe\Parameters\Device" "NvmeMaxWriteSplit"
+call :del "HKLM\SYSTEM\CurrentControlSet\Control\StorNVMe\Parameters\Device" "ForceFlush"
+call :del "HKLM\SYSTEM\CurrentControlSet\Control\StorNVMe\Parameters\Device" "ImmediateData"
+call :del "HKLM\SYSTEM\CurrentControlSet\Control\StorNVMe\Parameters\Device" "MaxSegmentsPerCommand"
+call :del "HKLM\SYSTEM\CurrentControlSet\Control\StorNVMe\Parameters\Device" "MaxOutstandingCmds"
+call :del "HKLM\SYSTEM\CurrentControlSet\Control\StorNVMe\Parameters\Device" "ForceEagerWrites"
+call :del "HKLM\SYSTEM\CurrentControlSet\Control\StorNVMe\Parameters\Device" "MaxQueuedCommands"
+call :del "HKLM\SYSTEM\CurrentControlSet\Control\StorNVMe\Parameters\Device" "MaxOutstandingIORequests"
+call :del "HKLM\SYSTEM\CurrentControlSet\Control\StorNVMe\Parameters\Device" "NumberOfRequests"
+call :del "HKLM\SYSTEM\CurrentControlSet\Control\StorNVMe\Parameters\Device" "IoSubmissionQueueCount"
+call :del "HKLM\SYSTEM\CurrentControlSet\Control\StorNVMe\Parameters\Device" "IoQueueDepth"
+call :del "HKLM\SYSTEM\CurrentControlSet\Control\StorNVMe\Parameters\Device" "HostMemoryBufferBytes"
+call :del "HKLM\SYSTEM\CurrentControlSet\Control\StorNVMe\Parameters\Device" "ArbitrationBurst"
+
+echo.
+echo RESULT: %GOOD% of %TOTAL% OK
+if not "%GOOD%"=="%TOTAL%" goto :bad
+if "%TOTAL%"=="0" goto :bad
+echo Restart Windows for the change to load.
+pause
+exit /b 0
+
+:bad
+echo Something did not go through. Read the [FAIL] lines above.
+pause
+exit /b 1
+
+:del
+set /a TOTAL+=1
+reg delete %1 /v %2 /f >nul 2>&1
+reg query %1 /v %2 >nul 2>&1
+if not errorlevel 1 goto :delbad
+echo [OK]   %~2 removed
+set /a GOOD+=1
+goto :eof
+:delbad
+echo [FAIL] %~2 is still there
+goto :eof

@@ -1,5 +1,7 @@
 Windows Registry Editor Version 5.00
 
+; The adapter number (0000) can be different on your PC. The README shows how to find it.
+
 [HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Class\{4d36e968-e325-11ce-bfc1-08002be10318}\0000]
 "AllowSnapshot"=dword:00000000
 "AllowSubscription"=dword:00000000
