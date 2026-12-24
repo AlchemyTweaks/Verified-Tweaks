@@ -38,7 +38,7 @@ AMD does not document these values for users. The equal results can also mean th
 2. **Apply:** the file for the value you want.
 3. **Check:** drop the `.reg` file on [`Check a reg file.bat`](../../Check%20a%20reg%20file.bat). It reads the registry and shows `[OK]` or `[FAIL]` for every value.
 4. Restart Windows, then capture the same scene you captured before.
-5. **Undo:** `3 pre rendered frames (default).reg`. Double-click it, then restart.
+5. **Undo:** `Pre-rendered frames 3 (default).reg`. Double-click it, then restart.
 
 ## Risk
 

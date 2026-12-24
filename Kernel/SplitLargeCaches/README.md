@@ -29,10 +29,10 @@ The name is in the kernel settings table of Windows 11 25H2 and missing from the
 ## Apply, check, undo
 
 1. Create a restore point: press Start, type `Create a restore point`, press **Create**.
-2. **Apply:** `SplitLargeCaches.reg`. Double-click it and accept the prompt.
+2. **Apply:** `Apply SplitLargeCaches.reg`. Double-click it and accept the prompt.
 3. **Check:** drop the `.reg` file on [`Check a reg file.bat`](../../Check%20a%20reg%20file.bat). It reads the registry and shows `[OK]` or `[FAIL]` for every value.
 4. Restart Windows, then capture the same scene you captured before.
-5. **Undo:** `Revert SplitLargeCaches.reg`. Double-click it, then restart.
+5. **Undo:** `Undo SplitLargeCaches.reg`. Double-click it, then restart.
 
 ## Risk
 

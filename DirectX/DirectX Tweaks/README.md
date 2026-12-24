@@ -13,7 +13,7 @@ Video: [DWM priority test](https://youtu.be/2uuBh--jxi4)
 ## What it changes
 
 <details>
-<summary><b>General DirectX Tweaks (1).bat</b>, 12 values</summary>
+<summary><b>Apply DirectX set 1.bat</b>, 12 values</summary>
 
 `HKLM\SOFTWARE\Microsoft\DirectX`
 
@@ -35,7 +35,7 @@ Video: [DWM priority test](https://youtu.be/2uuBh--jxi4)
 </details>
 
 <details>
-<summary><b>General DirectX Tweaks (2).bat</b>, 13 values</summary>
+<summary><b>Apply DirectX set 2.bat</b>, 13 values</summary>
 
 `HKLM\SYSTEM\CurrentControlSet\Services\DXGKrnl`
 
@@ -58,7 +58,7 @@ Video: [DWM priority test](https://youtu.be/2uuBh--jxi4)
 </details>
 
 <details>
-<summary><b>General DirectX Tweaks (3).bat</b>, 10 values</summary>
+<summary><b>Apply DirectX set 3.bat</b>, 10 values</summary>
 
 `HKLM\SOFTWARE\Microsoft\DirectDraw`
 
@@ -83,7 +83,7 @@ Video: [DWM priority test](https://youtu.be/2uuBh--jxi4)
 </details>
 
 <details>
-<summary><b>General DirectX Tweaks (4).bat</b>, 12 values</summary>
+<summary><b>Apply DirectX set 4.bat</b>, 12 values</summary>
 
 `HKLM\SOFTWARE\Microsoft\Direct3D\Drivers`
 
@@ -110,7 +110,7 @@ Video: [DWM priority test](https://youtu.be/2uuBh--jxi4)
 </details>
 
 <details>
-<summary><b>General DirectX Tweaks (5).bat</b>, 9 values</summary>
+<summary><b>Apply DirectX set 5.bat</b>, 9 values</summary>
 
 `HKLM\SOFTWARE\Microsoft\Direct3D`
 

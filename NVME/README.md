@@ -13,7 +13,7 @@ Video: [Testing NVMe Tweaks](https://youtu.be/ajM7Nelf6Uc)
 ## What it changes
 
 <details>
-<summary><b>Apply NVME Tweaks.bat</b>, 30 values</summary>
+<summary><b>Apply NVMe Tweaks.bat</b>, 30 values</summary>
 
 `HKLM\SYSTEM\CurrentControlSet\Services\stornvme\Parameters`
 
@@ -75,10 +75,10 @@ The only value I found documented for this driver is `IoTimeoutValue`, and it is
 ## Apply, check, undo
 
 1. Create a restore point: press Start, type `Create a restore point`, press **Create**.
-2. **Apply:** `Apply NVME Tweaks.bat`.
+2. **Apply:** `Apply NVMe Tweaks.bat`.
 3. **Check:** the `.bat` file prints `[OK]` or `[FAIL]` for every value and a `RESULT` line.
 4. Restart Windows, then capture the same scene you captured before.
-5. **Undo:** `Revert NVME Tweaks.bat`.
+5. **Undo:** `Undo NVMe Tweaks.bat`.
 
 Run `.bat` files with a right-click and **Run as administrator**.
 

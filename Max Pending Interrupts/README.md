@@ -9,7 +9,7 @@
 ## What it changes
 
 <details>
-<summary><b>Max Pending Interrupts.reg</b>, 53 values</summary>
+<summary><b>Apply Max Pending Interrupts.reg</b>, 53 values</summary>
 
 `HKLM\SYSTEM\CurrentControlSet\Control\Session Manager\Environment`
 
@@ -85,7 +85,7 @@ The file adds names such as `CPU_MAX_PENDING_INTERRUPTS` as environment variable
 2. **Apply:** nothing. I do not recommend applying this.
 3. **Check:** drop the `.reg` file on [`Check a reg file.bat`](../Check%20a%20reg%20file.bat). It reads the registry and shows `[OK]` or `[FAIL]` for every value.
 4. Restart Windows, then capture the same scene you captured before.
-5. **Undo:** `Revert Max Pending Interrupts.reg`. Double-click it, then restart.
+5. **Undo:** `Undo Max Pending Interrupts.reg`. Double-click it, then restart.
 
 ## Risk
 

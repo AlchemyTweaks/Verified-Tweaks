@@ -34,10 +34,10 @@ The setting limits how many network packets Windows handles while media is playi
 ## Apply, check, undo
 
 1. Create a restore point: press Start, type `Create a restore point`, press **Create**.
-2. **Apply:** `Disable NetworkThrottlingIndex.reg`. Double-click it and accept the prompt.
+2. **Apply:** `Apply NetworkThrottlingIndex off.reg`. Double-click it and accept the prompt.
 3. **Check:** drop the `.reg` file on [`Check a reg file.bat`](../../Check%20a%20reg%20file.bat). It reads the registry and shows `[OK]` or `[FAIL]` for every value.
 4. Restart Windows, then capture the same scene you captured before.
-5. **Undo:** `NetworkThrottlingIndex value 10.reg`. Double-click it, then restart.
+5. **Undo:** `Undo NetworkThrottlingIndex off.reg`. Double-click it, then restart.
 
 ## Risk
 

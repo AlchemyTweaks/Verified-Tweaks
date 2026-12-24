@@ -13,7 +13,7 @@ Video: [Can Desktop Window Manager (DWM) Tweaking improve performance?](https://
 ## What it changes
 
 <details>
-<summary><b>DWMFlipPresent.reg</b>, 3 values</summary>
+<summary><b>Apply DWMFlipPresent.reg</b>, 3 values</summary>
 
 `HKLM\SOFTWARE\Microsoft\Windows\DWM`
 
@@ -26,7 +26,7 @@ Video: [Can Desktop Window Manager (DWM) Tweaking improve performance?](https://
 </details>
 
 <details>
-<summary><b>DWMAdjustablesd-jdallmann.bat</b>, 18 values</summary>
+<summary><b>Apply DWMAdjustables (djdallmann).bat</b>, 18 values</summary>
 
 `HKLM\SOFTWARE\Microsoft\WINDOWS\DWM`
 
@@ -54,7 +54,7 @@ Video: [Can Desktop Window Manager (DWM) Tweaking improve performance?](https://
 </details>
 
 <details>
-<summary><b>DWMImmediateRender-Kizzimo.bat</b>, 23 values</summary>
+<summary><b>Apply DWMImmediateRender (Kizzimo).bat</b>, 23 values</summary>
 
 `HKLM\SOFTWARE\Microsoft\WINDOWS\DWM`
 
@@ -100,7 +100,7 @@ I found no public documentation from Microsoft for these names. Some of them sou
 2. **Apply:** one set at a time.
 3. **Check:** the `.bat` file prints `[OK]` or `[FAIL]` for every value and a `RESULT` line. For a `.reg` file, drop it on [`Check a reg file.bat`](../Check%20a%20reg%20file.bat). It reads the registry and shows `[OK]` or `[FAIL]` for every value.
 4. Restart Windows, then capture the same scene you captured before.
-5. **Undo:** the matching file in `Reverts`.
+5. **Undo:** the matching undo file.
 
 Run `.bat` files with a right-click and **Run as administrator**.
 

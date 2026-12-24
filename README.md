@@ -49,8 +49,8 @@ Windows and driver tweaks that I tested on video. For each one you get the video
 |---|---|---|---|---|
 | [Desktop Window Manager values](DWM) | In the video | No public documentation | Recommended | [watch](https://youtu.be/sXmdkHAMtvw) |
 | [D3D11 and D3D12 values](DirectX/D3D11%20-%20D3D12%20Tweaks) | No clear difference | No public documentation | Recommended | [watch](https://youtu.be/itTcqcJxtbo) |
-| [Direct3D values](DirectX/Direct3DTweaks) | Worse | No public documentation | Not recommended | [watch](https://youtu.be/fhrdDaLCrMo) |
-| [DirectX values, five sets](DirectX/DirectX%20Tweaks%20Deluxe%20Edition) | In the video | No public documentation | Recommended set 2 | [watch](https://youtu.be/2uuBh--jxi4) |
+| [Direct3D values](DirectX/Direct3D%20Tweaks) | Worse | No public documentation | Not recommended | [watch](https://youtu.be/fhrdDaLCrMo) |
+| [DirectX values, five sets](DirectX/DirectX%20Tweaks) | In the video | No public documentation | Recommended set 2 | [watch](https://youtu.be/2uuBh--jxi4) |
 
 ### AMD Radeon
 
@@ -81,7 +81,7 @@ Windows and driver tweaks that I tested on video. For each one you get the video
 2. **One tweak at a time.** With five changes at once you cannot tell which one helped or broke something.
 3. **Capture before and after.** Same scene, same length, at least 3 runs each. [How to benchmark a tweak](https://alchemytweaks.com/guides/benchmark-a-tweak).
 4. **Check that it was written.** `.bat` files print `[OK]` or `[FAIL]` for every value. For `.reg` files, drop the file on `Check a reg file.bat` in this folder. It only reads.
-5. **If you see no gain, undo it.** The page of each tweak says how.
+5. **If you see no gain, undo it.** The page of each tweak names the file that takes it back.
 
 > [!WARNING]
 > Use a test machine or a second Windows installation if you can. You apply these files at your own risk.

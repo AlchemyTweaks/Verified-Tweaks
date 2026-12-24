@@ -46,10 +46,10 @@ Microsoft: [Master your quantum](https://learn.microsoft.com/en-us/archive/blogs
 ## Apply, check, undo
 
 1. Create a restore point: press Start, type `Create a restore point`, press **Create**.
-2. **Apply:** `Recommended value.bat`.
+2. **Apply:** `Apply Win32PrioritySeparation 0x24.bat`.
 3. **Check:** the `.bat` file prints `[OK]` or `[FAIL]` for every value and a `RESULT` line.
 4. Capture the same scene you captured before.
-5. **Undo:** `Default Value.bat`.
+5. **Undo:** `Undo Win32PrioritySeparation 0x24.bat`.
 
 Run `.bat` files with a right-click and **Run as administrator**.
 

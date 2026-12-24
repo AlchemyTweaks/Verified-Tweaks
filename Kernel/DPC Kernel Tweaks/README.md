@@ -46,7 +46,7 @@ PC A (i3-4130, GTX 1050 Ti, 8 GB, Windows 10 22H2), 10 runs per state, `ntoskrnl
 2. **Apply:** `Apply DPC Kernel Tweaks.bat`.
 3. **Check:** the `.bat` file prints `[OK]` or `[FAIL]` for every value and a `RESULT` line.
 4. Restart Windows, then capture the same scene you captured before.
-5. **Undo:** `Revert DPC Kernel Tweaks.bat`.
+5. **Undo:** `Undo DPC Kernel Tweaks.bat`.
 
 Run `.bat` files with a right-click and **Run as administrator**.
 

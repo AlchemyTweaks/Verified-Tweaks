@@ -44,7 +44,7 @@ Microsoft: [Multimedia Class Scheduler Service](https://learn.microsoft.com/wind
 2. **Apply:** the file for the value you want.
 3. **Check:** drop the `.reg` file on [`Check a reg file.bat`](../../Check%20a%20reg%20file.bat). It reads the registry and shows `[OK]` or `[FAIL]` for every value.
 4. Restart Windows, then capture the same scene you captured before.
-5. **Undo:** `System Responsiveness 20 decimal (Windows default).reg`. Double-click it, then restart.
+5. **Undo:** `SystemResponsiveness 20 (default).reg`. Double-click it, then restart.
 
 ## Risk
 

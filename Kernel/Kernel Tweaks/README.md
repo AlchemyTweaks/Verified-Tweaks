@@ -54,7 +54,7 @@ The lows look better. With a frame cap and a single test session, I would want t
 2. **Apply:** `Apply Kernel Tweaks.bat`.
 3. **Check:** the `.bat` file prints `[OK]` or `[FAIL]` for every value and a `RESULT` line.
 4. Restart Windows, then capture the same scene you captured before.
-5. **Undo:** `Revert Kernel Tweaks.bat`.
+5. **Undo:** `Undo Kernel Tweaks.bat`.
 
 Run `.bat` files with a right-click and **Run as administrator**.
 

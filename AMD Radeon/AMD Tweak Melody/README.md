@@ -13,7 +13,7 @@ Video: [Improving AMD Radeon GPU's performance via registry & control panel](htt
 ## What it changes
 
 <details>
-<summary><b>AMD Tweak Melody.reg</b>, 30 values</summary>
+<summary><b>Apply AMD Tweak Melody.reg</b>, 30 values</summary>
 
 `HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e968-e325-11ce-bfc1-08002be10318}\0000`
 
@@ -66,10 +66,10 @@ AMD does not publish documentation for these names.
 > The file writes to adapter `0000`. If your PC also has integrated graphics, your card can be `0001` or higher. Open `regedit`, go to `HKLM\SYSTEM\CurrentControlSet\Control\Class\{4d36e968-e325-11ce-bfc1-08002be10318}` and open 0000, 0001 and so on until `DriverDesc` shows your card. Then change the number in the apply file **and** in the undo file with Notepad.
 
 1. Create a restore point: press Start, type `Create a restore point`, press **Create**.
-2. **Apply:** `AMD Tweak Melody.reg`. Double-click it and accept the prompt.
+2. **Apply:** `Apply AMD Tweak Melody.reg`. Double-click it and accept the prompt.
 3. **Check:** drop the `.reg` file on [`Check a reg file.bat`](../../Check%20a%20reg%20file.bat). It reads the registry and shows `[OK]` or `[FAIL]` for every value.
 4. Restart Windows, then capture the same scene you captured before.
-5. **Undo:** `Revert AMD Tweak Melody.reg`. Double-click it, then restart.
+5. **Undo:** `Undo AMD Tweak Melody.reg`. Double-click it, then restart.
 
 ## Risk
 

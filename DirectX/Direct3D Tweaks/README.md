@@ -13,7 +13,7 @@ Video: [Testing DirectX Tweaks #1](https://youtu.be/fhrdDaLCrMo)
 ## What it changes
 
 <details>
-<summary><b>Direct3D Tweaks(AMD).reg</b>, 6 values</summary>
+<summary><b>Apply Direct3D Tweaks (AMD).reg</b>, 6 values</summary>
 
 `HKCU\SOFTWARE\Microsoft\Direct3D`
 
@@ -49,7 +49,7 @@ Video: [Testing DirectX Tweaks #1](https://youtu.be/fhrdDaLCrMo)
 </details>
 
 <details>
-<summary><b>Direct3D Tweaks(INTEL).reg</b>, 7 values</summary>
+<summary><b>Apply Direct3D Tweaks (Intel).reg</b>, 7 values</summary>
 
 `HKCU\SOFTWARE\Microsoft\Direct3D`
 

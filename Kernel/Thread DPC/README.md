@@ -35,10 +35,10 @@ Microsoft: [Introduction to threaded DPCs](https://learn.microsoft.com/windows-h
 ## Apply, check, undo
 
 1. Create a restore point: press Start, type `Create a restore point`, press **Create**.
-2. **Apply:** `Apply Thread DPC.reg`. Double-click it and accept the prompt.
+2. **Apply:** `Apply Threaded DPCs off.reg`. Double-click it and accept the prompt.
 3. **Check:** drop the `.reg` file on [`Check a reg file.bat`](../../Check%20a%20reg%20file.bat). It reads the registry and shows `[OK]` or `[FAIL]` for every value.
 4. Restart Windows, then capture the same scene you captured before.
-5. **Undo:** `Revert Thread DPC.bat`.
+5. **Undo:** `Undo Threaded DPCs off.bat`.
 
 Run `.bat` files with a right-click and **Run as administrator**.
 

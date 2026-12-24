@@ -79,7 +79,7 @@ The results are in the video. There is no separate table for this one, so I quot
 2. **Apply:** `Power Tweaks.reg`. Double-click it and accept the prompt.
 3. **Check:** drop the `.reg` file on [`Check a reg file.bat`](../Check%20a%20reg%20file.bat). It reads the registry and shows `[OK]` or `[FAIL]` for every value.
 4. Restart Windows, then capture the same scene you captured before.
-5. **Undo:** `Revert Power Tweaks.reg`. Double-click it, then restart.
+5. **Undo:** `Undo Power Tweaks.reg`. Double-click it, then restart.
 
 ## Risk
 

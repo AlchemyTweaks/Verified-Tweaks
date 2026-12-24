@@ -13,7 +13,7 @@ Video: [Power Profile Events Priorities Tweaks Perf Analysis](https://youtu.be/1
 ## What it changes
 
 <details>
-<summary><b>Power Profile Events Priorities Tweaks - Tweaked.reg</b>, 19 values</summary>
+<summary><b>Apply Power Profile Event Priorities.reg</b>, 19 values</summary>
 
 `HKLM\SYSTEM\CurrentControlSet\Control\Power\Profile\Events\{54533251-82be-4824-96c1-47b60b740d00}\{0AABB002-A307-447e-9B81-1D819DF6C6D0}`
 
@@ -97,14 +97,14 @@ I found no public documentation from Microsoft for these priorities.
 ## Apply, check, undo
 
 1. Create a restore point: press Start, type `Create a restore point`, press **Create**.
-2. **Apply:** `Power Profile Events Priorities Tweaks - Tweaked.reg`. Double-click it and accept the prompt.
+2. **Apply:** `Apply Power Profile Event Priorities.reg`. Double-click it and accept the prompt.
 3. **Check:** drop the `.reg` file on [`Check a reg file.bat`](../Check%20a%20reg%20file.bat). It reads the registry and shows `[OK]` or `[FAIL]` for every value.
 4. Restart Windows, then capture the same scene you captured before.
-5. **Undo:** `Default.reg`. Double-click it, then restart.
+5. **Undo:** `Undo Power Profile Event Priorities.reg`. Double-click it, then restart.
 
 ## Risk
 
-Restart needed. `Default.reg` holds the original numbers from my PC. Export your own key first, so you can restore exactly what you had.
+Restart needed. `Undo Power Profile Event Priorities.reg` holds the original numbers from my PC. Export your own key first, so you can restore exactly what you had.
 
 ---
 

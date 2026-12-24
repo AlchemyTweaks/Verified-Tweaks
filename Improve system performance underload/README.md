@@ -29,7 +29,7 @@ The results are in the video. There is no separate table for this one, so I quot
 2. **Apply:** the file you want to test.
 3. **Check:** the `.bat` file prints `[OK]` or `[FAIL]` for every value and a `RESULT` line. For a `.reg` file, drop it on [`Check a reg file.bat`](../Check%20a%20reg%20file.bat). It reads the registry and shows `[OK]` or `[FAIL]` for every value.
 4. Restart Windows, then capture the same scene you captured before.
-5. **Undo:** the matching file in `Reverts`.
+5. **Undo:** the matching undo file.
 
 Run `.bat` files with a right-click and **Run as administrator**.
 

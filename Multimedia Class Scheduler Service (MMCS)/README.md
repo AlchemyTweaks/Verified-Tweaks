@@ -14,11 +14,11 @@ Video: [Testing Latency in MMCSS (Μultimedia Class Scheduler Service) with Lazy
 
 | File | Value | Data |
 |---|---|---|
-| Always on Enabled / Disabled | `AlwaysOn` | 1 / 0 |
-| LazyMode Enabled / Disabled | `LazyMode` | 1 / 0 |
-| LazyModeTimeout(25000), (50000), (100000) | `LazyModeTimeout` | as named |
-| LazyModeTimeout(Default) | `LazyModeTimeout` | removed |
-| MMCSS DISABLE / ENABLE | service `Start` | 4 / 2 |
+| AlwaysOn on / off | `AlwaysOn` | 1 / 0 |
+| LazyMode on / off | `LazyMode` | 1 / 0 |
+| LazyModeTimeout 25000, 50000, 100000 | `LazyModeTimeout` | as named |
+| LazyModeTimeout default | `LazyModeTimeout` | removed |
+| MMCSS service off / on (default) | service `Start` | 4 / 2 |
 
 The first four are in `HKLM\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Multimedia\SystemProfile`.
 
@@ -36,7 +36,7 @@ Microsoft documents [the service](https://learn.microsoft.com/windows/win32/proc
 2. **Apply:** the file for the setting you want.
 3. **Check:** the `.bat` file prints `[OK]` or `[FAIL]` for every value and a `RESULT` line. For a `.reg` file, drop it on [`Check a reg file.bat`](../Check%20a%20reg%20file.bat). It reads the registry and shows `[OK]` or `[FAIL]` for every value.
 4. Restart Windows, then capture the same scene you captured before.
-5. **Undo:** `Revert all MMCSS values.bat`.
+5. **Undo:** `Undo all MMCSS values.bat`.
 
 Run `.bat` files with a right-click and **Run as administrator**.
 

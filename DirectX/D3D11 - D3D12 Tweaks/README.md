@@ -50,10 +50,10 @@ The names look like DirectX options, but I found no public documentation that Di
 ## Apply, check, undo
 
 1. Create a restore point: press Start, type `Create a restore point`, press **Create**.
-2. **Apply:** `D3D11 - D3D12 Tweaks.bat`.
+2. **Apply:** `Apply D3D11 - D3D12 Tweaks.bat`.
 3. **Check:** the `.bat` file prints `[OK]` or `[FAIL]` for every value and a `RESULT` line.
 4. Restart Windows, then capture the same scene you captured before.
-5. **Undo:** `Revert D3D11 - D3D12 Tweaks.bat`.
+5. **Undo:** `Undo D3D11 - D3D12 Tweaks.bat`.
 
 Run `.bat` files with a right-click and **Run as administrator**.
 
